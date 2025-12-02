@@ -1,0 +1,391 @@
+<resources>
+    <string name="app_name">TwogetherWithMe</string>
+    <string name="elderly">Elderly</string>
+    <string name="child">Children</string>
+    <string name="login">Log In</string>
+    <string name="logout">Log Out</string>
+    <string name="notifications">Notifications</string>
+    <string name="top_bar_add_new_appointment">Add New Appointment</string>
+    <string name="top_bar_add_new_medication">Add New Medication</string>
+    <string name="top_bar_medication_history">Medication History</string>
+    <string name="back_button">Back</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="menu_button">Menu</string>
+    <string name="left_action">Left Action</string>
+    <string name="right_action">Right Action</string>
+    <string name="online">Online</string>
+    <string name="offline">Offline</string>
+    <string name="notifications_count">99+</string>
+    <string name="refresh_button">Refresh</string>
+    <string name="profile_img">Profile Picture</string>
+    <string name="navigate_text">Navigate</string>
+
+    <!-- Notification Tab Strings -->
+    <string name="sent_text">Sent</string>
+    <string name="unread_text">Unread</string>
+    <string name="no_received_notifications_title">No Received Notifications</string>
+    <string name="no_received_notifications_subtitle">You haven\'t received any notifications yet.</string>
+    <string name="no_sent_notifications_title">No Sent Notifications</string>
+    <string name="no_sent_notifications_subtitle">You haven\'t sent any notifications yet.</string>
+
+    <!--Side Bar-->
+    <string name="home_desc">Go to home screen</string>
+    <string name="appointment_desc">View appointments</string>
+    <string name="medication_desc">View medications</string>
+    <string name="settings_desc">Go to settings</string>
+    <string name="profile_desc">View Profile</string>
+    <string name="book_appointment_desc">Book new appointment</string>
+    <string name="missed_appointment_desc">View missed appointments</string>
+
+    <!-- Elderly Home -->
+    <string name="elderly_home_title">Elderly Home</string>
+    <string name="elderly_welcome_greeting">Good Morning!</string>
+    <string name="elderly_welcome_subtitle">How are you feeling today?</string>
+
+    <!-- Elderly SideBar -->
+    <string name="elderly_sidebar_title">Elderly Profile</string>
+    <string name="elderly_sidebar_subtitle">Welcome Back</string>
+    <string name="elderly_sidebar_home">Home</string>
+    <string name="elderly_sidebar_appointments">Appointments</string>
+    <string name="elderly_sidebar_medication">Medications</string>
+    <string name="elderly_sidebar_profile">Profile</string>
+    <string name="elderly_sidebar_settings">Settings</string>
+    <string name="elderly_sidebar_logout">Log Out</string>
+
+    <!-- Elderly Cards -->
+    <string name="elderly_card_appointments_title">Upcoming Appointments</string>
+    <string name="elderly_card_emergency_title">EMERGENCY</string>
+    <string name="elderly_card_emergency_subtitle">Tap for help</string>
+    <string name="elderly_card_medication_title">Daily Medication</string>
+    <string name="elderly_card_profile_title">My Profile</string>
+
+    <!-- Children Home -->
+    <string name="children_home_title">Children Home</string>
+    <string name="children_welcome_greeting">Hello There!</string>
+    <string name="children_welcome_subtitle">Ready to help your Elderly?</string>
+
+    <!-- Children SideBar -->
+    <string name="children_sidebar_title">Children Profile</string>
+    <string name="children_sidebar_subtitle">Welcome Back</string>
+    <string name="children_sidebar_home">Home</string>
+    <string name="children_sidebar_book_appointments">Book Appointment</string>
+    <string name="children_sidebar_appointments">Appointments</string>
+    <string name="children_sidebar_missed_appointments">Missed Appointments</string>
+    <string name="children_sidebar_medication">Medications</string>
+    <string name="children_sidebar_profile">Profile</string>
+    <string name="children_sidebar_settings">Settings</string>
+    <string name="children_sidebar_logout">Log Out</string>
+
+    <!-- Children Cards -->
+    <string name="children_card_appointments_title">Upcoming Appointments</string>
+    <string name="children_card_book_appointments_title">Book Appointment</string>
+    <string name="children_card_book_appointments_subtitle">Schedule new visits!</string>
+    <string name="children_card_medication_title">Daily Medication</string>
+    <string name="children_card_profile_title">My Profile</string>
+    <string name="children_card_add_medication_title">Add Medication</string>
+    <string name="children_card_add_medication_subtitle">Add new prescription</string>
+
+    <!--Emergency Strings-->
+    <string name="emergency_exit_dialog_title">Exit Emergency?</string>
+    <string name="emergency_exit_dialog_text">Are you sure you want to exit emergency mode? This will cancel the emergency call.</string>
+    <string name="emergency_exit_button">Exit Emergency</string>
+    <string name="emergency_stay_button">Stay</string>
+    <string name="emergency_title">EMERGENCY</string>
+    <string name="emergency_subtitle">Help is being called automatically</string>
+    <string name="emergency_text">Emergency will be sent in </string>
+    <string name="emergency_time">seconds</string>
+    <string name="emergency_keep_holding">Keep Holding...</string>
+    <string name="emergency_hold_to_cancel">Hold to Cancel</string>
+    <string name="emergency_hold_3_seconds">Hold the button above for 3 seconds to cancel emergency</string>
+
+    <!--Data Card Strings-->
+    <string name="load_appointment">Loading appointments...</string>
+    <string name="today_at">Today at </string>
+    <string name="tomorrow_at">Tomorrow at </string>
+    <string name="next_text">Next: </string>
+    <string name="appointment_count_today"> appointments today</string>
+    <string name="only_appointment_today">Only appointment today</string>
+    <string name="next_appointment_tomorrow">Next appointment tomorrow</string>
+    <string name="in">In</string>
+    <string name="appointment_count_days">days</string>
+    <string name="appointment_count_weeks">weeks</string>
+    <string name="appointment_count_months">months</string>
+    <string name="all_caught_up">All caught up!</string>
+    <string name="smiling_face">:D</string>
+    <string name="no_appointment_scheduled_text">No appointments scheduled</string>
+
+    <!--Home Page-->
+    <string name="medication_card_title">Today\'s Medications</string>
+    <string name="medication_completed_text"> completed</string>
+    <string name="exit_text">Press back again to exit</string>
+
+    <!--Notification Page-->
+    <string name="loading_notification">Loading notifications...</string>
+    <string name="no_new_notification_text">No new notifications to show</string>
+    <string name="new_text">New </string>
+    <string name="mark_all_read">Mark all read</string>
+    <string name="read_text">Read </string>
+    <string name="hide_text">Hide</string>
+    <string name="show_text">Show</string>
+    <string name="notification_dialog_title">Mark All as Read?</string>
+    <string name="notification_dialog_subtitle">This will mark all </string>
+    <string name="notification_dialog_body"> unread notifications as read. You can still access them in your notification history.</string>
+    <string name="notification_dialog_yes_button">Yes, mark all read</string>
+    <string name="mark_as_read">Mark as read</string>
+    <string name="received_text">Received: </string>
+    <string name="medication_reminder_title">Medication Reminder</string>
+    <string name="medication_reminder_subtitle">Don\'t forget to take your medication with water. If you have any side effects, contact your doctor.</string>
+    <string name="appointment_subtitle">Please bring your ID, insurance card, and a list of current medications.</string>
+
+    <!--Appointment Dialog Strings-->
+    <string name="home_button_text">Return to Home</string>
+    <string name="cancel_dialog_title">Cancel Appointment</string>
+    <string name="cancel_dialog_body">Are you sure you want to cancel this appointment?</string>
+    <string name="cancel_reason_field">Reason for cancellation (Optional)</string>
+    <string name="cancel_dialog_keep_button">Keep Appointment</string>
+
+    <string name="confirm_dialog_rebook_title">Confirm Rebook Appointment</string>
+    <string name="confirm_dialog_add_title">Confirm New Appointment</string>
+    <string name="confirm_dialog_subtitle">Please review the appointment details:</string>
+
+    <string name="qr_code_dialog_title">Appointment QR Code</string>
+    <string name="qr_code_dialog_icon_close">Close</string>
+    <string name="qr_code_dialog_image_QR_Code">QR Code</string>
+    <string name="qr_code_dialog_show_subtitle">Show this code to hospital staff</string>
+
+    <string name="date_filter_dialog_title">Filter by Date</string>
+    <string name="date_filer_dialog_all_time">All Time</string>
+    <string name="date_filter_dialog_all_time_desc">Show all appointments</string>
+    <string name="date_filer_dialog_today">Today</string>
+    <string name="date_filter_dialog_today_desc">Show today\'s appointments</string>
+    <string name="date_filer_dialog_this_week">This Week</string>
+    <string name="date_filter_dialog_this_week_desc">Show this week\'s appointments</string>
+    <string name="date_filer_dialog_this_month">This Month</string>
+    <string name="date_filter_dialog_this_month_desc">Show this month\'s appointments</string>
+    <string name="date_filter_dialog_custom_range">Custom Range</string>
+    <string name="date_filter_dialog_custom_range_text">Select specific date range</string>
+    <string name="date_filter_dialog_custom_range_start">Start Date</string>
+    <string name="date_filter_dialog_custom_range_end">End Date</string>
+    <string name="date_filter_dialog_apply_button">Apply</string>
+    <string name="date_filter_dialog_OK_button">OK</string>
+
+    <!--Add Appointment Strings-->
+    <string name="add_appointment_elderly_phone">+60123456789</string>
+    <string name="add_appointment_rebooking_appointment">Rebooking Appointment</string>
+    <string name="add_appointment_rebook_banner_subtitle">Please select a new date and time for your appointment</string>
+    <string name="add_appointment_rebook_banner_original_title">Original Appointment:</string>
+    <string name="add_appointment_patient_name">Patient</string>
+    <string name="add_appointment_new_appointment">New appointment</string>
+    <string name="add_appointment_select_date_and_time">Select Date and Time</string>
+    <string name="add_appointment_dialog_discard_title">Discard Changes?</string>
+    <string name="add_appointment_dialog_discard_subtitle">You have unsaved changes that will be lost if you go back.</string>
+    <string name="add_appointment_dialog_discard_body">Are you sure you want to discard your changes?</string>
+    <string name="add_appointment_dialog_keep_editing_button">Keep Editing</string>
+    <string name="add_appointment_dialog_discard_button">Discard</string>
+    <string name="add_appointment_text_am">AM</string>
+    <string name="add_appointment_text_pm">PM</string>
+    <string name="add_appointment_text_hour">Hour</string>
+    <string name="add_appointment_text_minute">Minute</string>
+    <string name="add_appointment_text_am_and_pm">AM/PM</string>
+    <string name="add_appointment_text_year">Year</string>
+    <string name="add_appointment_text_month">Month</string>
+    <string name="add_appointment_text_day">Day</string>
+    <string name="add_appointment_profile_default">Default Avatar</string>
+    <string name="add_appointment_profile_user">User Image</string>
+
+    <!--Appointment Strings-->
+    <string name="appointment_text_date">Date</string>
+    <string name="appointment_text_time">Time</string>
+    <string name="appointment_text_hospital">Hospital</string>
+    <string name="appointment_text_speciality">Speciality</string>
+    <string name="appointment_text_doctor_name">Doctor Name (Optional)</string>
+    <string name="appointment_text_doctor_not_avail">N/A</string>
+    <string name="appointment_text_notes">Additional Notes (Optional)</string>
+    <string name="appointment_review_button">Review</string>
+    <string name="appointment_confirm_button">Confirm</string>
+    <string name="appointment_rebook_button">Rebook</string>
+    <string name="appointment_card_details">Appointment Details</string>
+    <string name="appointment_status_upcoming">UPCOMING</string>
+    <string name="appointment_status_completed">COMPLETED</string>
+    <string name="appointment_status_missed">MISSED</string>
+    <string name="appointment_status_cancelled">CANCELLED</string>
+    <string name="appointment_more_options">More Options</string>
+    <string name="appointment_drop_down_button_completed">Mark as Completed</string>
+    <string name="appointment_drop_down_button_cancelled">Mark as Cancelled</string>
+    <string name="appointment_drop_down_button_missed">Mark as Missed</string>
+    <string name="appointment_drop_down_button_rebook">Rebook Appointment</string>
+    <string name="appointment_card_doctor_name">Doctor Name</string>
+    <string name="appointment_card_notes">Notes:</string>
+    <string name="appointment_card_reason">Reason:</string>
+    <string name="appointment_card_view_qr">Tap to View</string>
+    <string name="appointment_status_dialog_confirm_subtitle">Are you sure you want to mark </string>
+    <string name="appointment_status_dialog_complete"> as completed?</string>
+    <string name="appointment_status_dialog_confirm_complete_text">Mark Completed</string>
+    <string name="appointment_status_dialog_miss"> as missed?</string>
+    <string name="appointment_status_dialog_confirm_miss_text">Mark Missed</string>
+    <string name="appointment_status_dialog_cancel"> as cancelled?</string>
+    <string name="appointment_status_dialog_confirm_cancel_text">Mark Cancelled</string>
+    <string name="appointment_status_dialog_rebook_subtitle">Would you like to rebook </string>
+
+    <string name="appointment_empty_state_upcoming_title">No upcoming appointments</string>
+    <string name="appointment_empty_state_upcoming_subtitle_child">Tap the + button to add one!</string>
+    <string name="appointment_empty_state_upcoming_subtitle_elderly">Contact your healthcare provider</string>
+    <string name="appointment_empty_state_completed_title">No completed appointments</string>
+    <string name="appointment_empty_state_completed_subtitle">Completed appointments will appear here</string>
+    <string name="appointment_empty_state_cancelled_title">No cancelled appointments!</string>
+    <string name="appointment_empty_state_cancelled_subtitle_">Cancelled appointments will appear here</string>
+    <string name="appointment_empty_state_missed_title">No missed appointments!</string>
+    <string name="appointment_empty_state_missed_subtitle_">All appointments have been attended</string>
+
+    <!--QR Scanner String-->
+    <string name="camera_permission_text">Camera permission required</string>
+    <string name="invalid_qr">Invalid QR Code</string>
+    <string name="scan_qr">Scan appointment QR code</string>
+    <string name="scanner_title">Appointment Scanner</string>
+    <string name="scanner_subtitle">Scan QR Code</string>
+    <string name="scanner_body">Scan QR code to mark appointment as completed</string>
+    <string name="confirm_appointment_title">Confirm Appointment</string>
+    <string name="error_missing_userID">Invalid QR code: missing userId</string>
+    <string name="error">Error</string>
+
+    <!-- Profile Strings -->
+    <string name="register">REGISTER</string>
+    <string name="expPhone">Eg. +60123456789"</string>
+    <string name="otp">Thank you for registering WITHME.\nPlease type the OTP as shared on your mobile</string>
+    <string name="PWrequirement">Password requirement:\n• Minimum 8 characters\n• At least 1 uppercase, 1 lowercase, 1 digit, 1 special character</string>
+    <string name="linkRemind">Reminder: To link the accounts, please add your phone number in the other account.</string>
+    <string name="linkAsk">Enter the phone number you want to connect with</string>
+
+    <!-- Medication Part -->
+    <string name="usage">Usage</string>
+    <string name="before_meal">Before Meal</string>
+    <string name="after_meal">After Meal</string>
+    <string name="pick_date">Pick date</string>
+    <string name="start_date">Start Date (DD-MM-YYYY)</string>
+    <string name="end_date">End Date (DD-MM-YYYY)</string>
+    <string name="duration_days">Duration (days)</string>
+    <string name="interval_days">Interval Days</string>
+    <string name="times_per_day">Times per day</string>
+    <string name="times">Times</string>
+    <string name="medication_name">Medication Name</string>
+    <string name="dosage">Dosage</string>
+    <string name="frequency">Frequency</string>
+    <string name="remark">Remark</string>
+    <string name="save_medication">Save Medication</string>
+    <string name="start_date_required">Start Date is required</string>
+    <string name="end_date_required">End Date is required</string>
+    <string name="please_enter_valid_number_of_days">Please enter a valid number of days</string>
+    <string name="time_required">Time is required</string>
+    <string name="invalid_hour">Invalid hour</string>
+    <string name="invalid_minute">Invalid minute</string>
+    <string name="hour_range_error">Hour must be 1-12</string>
+    <string name="minute_range_error">Minute must be 0-59</string>
+    <string name="time_passed">Time has already passed for today</string>
+    <string name="add_medication">Add Medication</string>
+    <string name="daily">Daily</string>
+    <string name="interval">Interval</string>
+    <string name="course">Course</string>
+    <string name="required_star">*</string>
+    <string name="success_added">Medication added successfully</string>
+    <string name="validation_failed">Validation failed, please check fields</string>
+    <string name="name_required">Name is required</string>
+    <string name="dosage_required">Dosage is required</string>
+    <string name="timeUse_required">Time Use is required</string>
+    <string name="update_medication">Update Medication</string>
+    <string name="time">Time</string>
+    <string name="name">Name</string>
+    <string name="timeUse">Time Use</string>
+    <string name="remark_optional">Remark (Optional)</string>
+    <string name="save">Save</string>
+    <string name="taken">Taken:</string>
+    <string name="taken_status">Taken Status</string>
+    <string name="update">Update</string>
+    <string name="delete">Delete</string>
+    <string name="confirm_delete">Confirm Delete</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="option">option</string>
+    <string name="menu">menu</string>
+    <string name="notification">Notifications</string>
+    <string name="mon">Mon</string>
+    <string name="tue">Tue</string>
+    <string name="wed">Wed</string>
+    <string name="thu">Thu</string>
+    <string name="fri">Fri</string>
+    <string name="sat">Sat</string>
+    <string name="sun">Sun</string>
+    <string name="medication">Medication</string>
+    <string name="add">Add</string>
+    <string name="no_medications_scheduled">No medications scheduled for this date</string>
+    <string name="selectMandY">Select Month and Year</string>
+    <string name="no_medication_history_found">No medication history found</string>
+    <string name="medication_history">Medication History</string>
+    <string name="hour_two_digits">Hour must be two digits (e.g., 01)</string>
+    <string name="minute_two_digits">Minute must be two digits (e.g., 05)</string>
+    <string name="time_format">Format= 00:00 AM</string>
+
+    <!-- Profile Strings -->
+    <string name="profile_title">Profile</string>
+    <string name="edit_profile_title">Edit Profile</string>
+    <string name="change_password_title">Change Password</string>
+    <string name="personal_information_title">Personal Information</string>
+    <string name="linked_account_title">Linked Account</string>
+
+    <!-- Profile Actions -->
+    <string name="view_personal_info">Personal Information</string>
+    <string name="edit_profile_action">Edit Profile</string>
+    <string name="change_password_action">Change Password</string>
+    <string name="linked_account_action">Linked Account</string>
+    <string name="delete_account_action">Delete Account</string>
+
+    <!-- Form Fields -->
+    <string name="field_name">Name</string>
+    <string name="field_address">Address</string>
+    <string name="field_phone">Phone Number</string>
+    <string name="field_age">Age</string>
+    <string name="field_gender">Gender</string>
+    <string name="field_ic_number">IC Number</string>
+    <string name="field_email">Email</string>
+    <string name="field_medical_condition">Medical Condition</string>
+    <string name="field_allergies">Allergies</string>
+    <string name="field_blood_type">Blood Type</string>
+    <string name="field_insurance">Insurance</string>
+    <string name="field_emergency_contact">Emergency Contact</string>
+    <string name="field_emergency_contact_name">Emergency Contact Name</string>
+
+    <!-- Validation Messages -->
+    <string name="validation_name_required">Name is required</string>
+    <string name="validation_name_too_long">Name must be less than 50 characters</string>
+    <string name="validation_address_too_long">Address must be less than 200 characters</string>
+    <string name="validation_ic_invalid">Invalid IC format (YYMMDD-PB-####)</string>
+    <string name="validation_phone_invalid">Invalid phone number</string>
+    <string name="validation_blood_type_invalid">Blood type must be A, B, AB, or O with +/-</string>
+    <string name="validation_field_too_long">Field must be less than %d characters</string>
+
+    <!-- Dialog Messages -->
+    <string name="unsaved_changes_title">Unsaved Changes</string>
+    <string name="unsaved_changes_message">You have unsaved changes. Do you want to save before leaving?</string>
+    <string name="save_button">Save</string>
+    <string name="discard_button">Discard</string>
+    <string name="verify_password_title">Verify Password</string>
+    <string name="verify_password_message">Enter your password to edit sensitive information</string>
+    <string name="password_incorrect">Incorrect password</string>
+    <string name="confirm_delete_title">Delete Account</string>
+    <string name="confirm_delete_message">Are you sure you want to delete your account? This action cannot be undone.</string>
+
+    <!-- Success/Error Messages -->
+    <string name="profile_updated">Profile updated successfully</string>
+    <string name="password_changed">Password changed successfully</string>
+    <string name="account_deleted">Account deleted successfully</string>
+    <string name="loading_profile">Loading profile…</string>
+    <string name="error_loading_profile">Failed to load profile</string>
+
+    <!-- Placeholders -->
+    <string name="ic_placeholder">YYMMDD-PB-####</string>
+    <string name="blood_type_placeholder">A+, B-, AB+, O-</string>
+    <string name="phone_placeholder">+60XXXXXXXXX</string>
+
+    stringResource(id = R.string.no)
+    context.getString(R.string.time_required)
+
+</resources>

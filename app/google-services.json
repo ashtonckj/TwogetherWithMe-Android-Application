@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "987986995681",
+    "project_id": "twogetherwithme-a6e04",
+    "storage_bucket": "twogetherwithme-a6e04.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:987986995681:android:8628c94ef32bafa3e48aa0",
+        "android_client_info": {
+          "package_name": "com.ashtonckj.twogetherwithme"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_P4dbyRChMCCoNllNXoah5tPJr4qBM4o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
